@@ -2,9 +2,9 @@
 
 # Francisco Neto
 
-**Engenheiro de Dados** · Python · Big Data · Direito & Tecnologia
+**Engenheiro de Dados** · Python · Data Science · Analytics · Big Data
 
-<sub>Construo pipelines confiáveis e estudo as regras que governam os dados.</sub>
+<sub>Transformo dados brutos em pipelines confiáveis, análises e decisões.</sub>
 
 <br/>
 
@@ -19,7 +19,9 @@
 
 ## Sobre
 
-Atualmente trabalho como **Engenheiro de Dados**, desenhando e mantendo pipelines de ingestão, transformação e consumo de dados em escala. Minha base é em ciência de dados e back-end com Python (Django), e hoje estudo **Direito na UFLA**, o que me dá um olhar próprio sobre privacidade, LGPD e governança.
+Atualmente trabalho como **Engenheiro de Dados**, desenhando e mantendo pipelines de ingestão, transformação e consumo de dados em escala. Minha base é **Python**, **análise de dados**, **ciência de dados** e **analytics**, com experiência em back-end com Django. Gosto de explorar dados em **Jupyter Notebook**, levar o que funciona para produção e contar a história por trás dos números.
+
+Fora do trabalho, meu hobby é o **Direito**, que me dá um olhar próprio sobre privacidade, LGPD e governança de dados.
 
 <br/>
 
@@ -74,12 +76,24 @@ Atualmente trabalho como **Engenheiro de Dados**, desenhando e mantendo pipeline
     </td>
   </tr>
   <tr>
-    <td><b>Ciência de dados</b></td>
+    <td><b>Data Science e Machine Learning</b></td>
     <td>
+      <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" />
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" />
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+      <img src="https://img.shields.io/badge/Statsmodels-4051B5?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Análise e visualização</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
+      <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square" />
+      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black" />
     </td>
   </tr>
 </table>
@@ -101,7 +115,9 @@ Princípios: **idempotência**, **observabilidade**, **qualidade desde a origem*
 
 <br/>
 
-## Direito e dados
+## Fora do código: Direito
+
+O Direito é meu hobby, e ele conversa bem com o meu trabalho:
 
 | Tema | Interesse |
 | --- | --- |
@@ -118,7 +134,7 @@ Princípios: **idempotência**, **observabilidade**, **qualidade desde a origem*
 - [ ] Otimização e tuning de Spark
 - [ ] Arquitetura Lakehouse (Delta Lake / Iceberg)
 - [ ] Streaming em tempo real com Kafka
-- [ ] Concluir a graduação em Direito
+- [ ] Projetos de análise de dados em Jupyter, publicados aqui
 
 <br/>
 
@@ -135,7 +151,7 @@ Princípios: **idempotência**, **observabilidade**, **qualidade desde a origem*
 
 ## Contato
 
-Pergunte-me sobre **Python, SQL, Spark, Hive, Airflow, Data Science, Django** ou sobre **Direito e tecnologia**.
+Pergunte-me sobre **Python, SQL, Spark, Hive, Airflow, Analytics, Data Science, Jupyter, Django** ou sobre **Direito e tecnologia** (meu hobby).
 📫 [francisconetodata@gmail.com](mailto:francisconetodata@gmail.com)
 
 <br/>
